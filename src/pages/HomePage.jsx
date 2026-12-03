@@ -1,8 +1,10 @@
 import Hero from '../components/Hero.jsx'
 import SectionHeading from '../components/SectionHeading.jsx'
 import ServiceCard from '../components/ServiceCard.jsx'
+import ProductCard from '../components/ProductCard.jsx'
 import TeamCard from '../components/TeamCard.jsx'
 import { services } from '../data/services.js'
+import { products } from '../data/products.js'
 import { teamMembers } from '../data/team.js'
 import heroImage from '../assets/images/hero-barbershop.jpg'
 
@@ -41,7 +43,7 @@ function HomePage() {
             <div className="col-12 col-md-6">
               <p className="mb-0">
                 For over 35 years, we have served grandfathers, fathers,
-                brothers, and sons — each visit a testament to our dedication to
+                brothers, and sons - each visit a testament to our dedication to
                 craftsmanship and building lasting relationships. Prices and
                 service offerings may vary depending on the branch.
               </p>
@@ -73,6 +75,23 @@ function HomePage() {
       </section>
 
       <section className="py-5">
+        <div className="container">
+          <SectionHeading
+            eyebrow="Our products"
+            title="Elevate your everyday grooming"
+            lead="A small selection of Bruno's products, also available in all stores. Names and prices are from the official site."
+          />
+          <div className="row g-4">
+            {products.map((product) => (
+              <div className="col-12 col-md-6 col-lg-4" key={product.id}>
+                <ProductCard product={product} />
+              </div>
+            ))}
+          </div>
+        </div>
+      </section>
+
+      <section className="py-5 bg-body-tertiary">
         <div className="container">
           <SectionHeading
             eyebrow="The team"
