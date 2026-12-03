@@ -6,3 +6,7 @@ export function formatPhp(amount) {
     maximumFractionDigits: 0,
   }).format(amount)
 }
+
+export function formatYears(years) {
+  return years === 1 ? '1 year' : `${years} years`
+}
