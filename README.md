@@ -1,4 +1,4 @@
-# Bruno's Barbers — Unofficial Student Redesign
+# Bruno's Barbers - Unofficial Student Redesign
 
 A frontend-only, mobile-responsive redesign of the Bruno's Barbers website,
 built as a school quiz project with React and Vite.
